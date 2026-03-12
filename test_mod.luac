@@ -1,0 +1,2 @@
+-- 初叶定制
+local f=LuaVMP68ba4724("V5YPVmtalFdA=^u3vwb~4q|1asmoA4^BA>n5ozp#5%Bv69Qm&(EM_A)IW;L~s&77Ijci0H8DWtgR^fc<_UIAz<gvoD?r<N>Dv+AjIAjII*4I<?HSCaGmZgJtui9yjX5&W5>9RmkwTh-P^ujGap>U3gBSNWvA<`G|1kYsYM}1U^nG%Pi3-TWL~t<+%)7SxmJk_t+l$ah%1`1h0Jj){gsT~?Q_-qb8C^Ou@Z-6j->qVgDN`xyC2pkHl0Y@@8CCUorFXHk%JxgRb$D7PCjuF$rPigHqW>jWxoCWO%Y}Zzn*STPjtUaW.") if f then return f(...) end

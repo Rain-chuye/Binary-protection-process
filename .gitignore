@@ -1,0 +1,9 @@
+*.o
+*.so
+*.a
+*.log
+bin/
+lua_vm_extracted/
+lua-5.3.3/
+test.luac
+test.lua
